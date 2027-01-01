@@ -9,11 +9,34 @@ body {
   color: #e0e0e0;
   font-family: system-ui, -apple-system, sans-serif;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 20px;
   min-height: 100vh;
   user-select: none;
 }
+
+/* ---- Título ---- */
+.game-title {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 56px;
+  font-weight: 900;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+  display: flex;
+}
+
+.game-title span {
+  text-shadow: 0 0 12px currentColor, 3px 3px 0 rgba(0, 0, 0, 0.5);
+}
+
+.game-title span:nth-child(1) { color: #e57373; }
+.game-title span:nth-child(2) { color: #ffb74d; }
+.game-title span:nth-child(3) { color: #fff176; }
+.game-title span:nth-child(4) { color: #81c784; }
+.game-title span:nth-child(5) { color: #4dd0e1; }
+.game-title span:nth-child(6) { color: #ba68c8; }
 
 .wrapper {
   position: relative;
